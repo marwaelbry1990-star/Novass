@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://novass-one.vercel.app/sitemap.xml
